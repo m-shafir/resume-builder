@@ -1,0 +1,18 @@
+index.js file setups
+
+---
+
+1 : import json server library - require keyword
+2 : create the server using creare() method in library
+3 : setup port for the server
+4 : run the server and make it listen to the request coming to the server.
+
+5 : invoke middleware to parse the json data.
+
+=> middleware is a function which have ability to break the request response cycle
+
+- defaults() - predifined middleware
+
+nodemon - auto compilation - install - npm i nodemon / npm i -g nodemon
+
+Axios : Promise based HTTP client for the browser and node.js
